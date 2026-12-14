@@ -1,0 +1,12 @@
+{
+  "schema": "runtime-witness.bundle.v2",
+  "generated_at": "2026-12-13T19:36:01.416153+00:00",
+  "execution_mode": "boundary_executes",
+  "ledger_id": "575b5495db428923fc06d928fb707dc8",
+  "key_fingerprint": "sha256:4b53da58566c0117bd3454a3756004c2f9f14b6b1dd8a5c3b6f965adf45a660a",
+  "receipt_count": 12,
+  "head_hash": "sha256:2c90e4d81ffe1a54c05a52f58df1b12b8abe221fa935648abf8373b4e68f26b1",
+  "chain_sha256": "sha256:52fe4b556277505a0153688548fcd1e5ed37dde3ea3689db3f1e48d4fc5a1c92",
+  "revocation_checkpoints": [],
+  "signature": "ed25519:bhJWQ5j+SzbKE9DIDHGRGghpj3LG8csIdRTsZewtPth70zku80X7qwaRdFT9XCOFCw4Yorkvms7y6Y3C32soBg=="
+}
